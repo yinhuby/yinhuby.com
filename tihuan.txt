@@ -1,0 +1,26 @@
+-# ===== 公司信息 =====
+HK ENIX CO., LIMITED
+→ 替换为：Silverlake Industrial Co., Limited
+
+Room 1011, 10/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong
+→ 替换为：Rm 316 3/F 143 WAI YIP ST, Kwun Tong, HK
+
+hkheng.com
+→ 替换为：yinhuby.com
+
+support@hkheng.com
+→ 替换为：support@yinhuby.com
+
+liuxiang@hkheng.com
+→ 替换为：caoyong@yinhuby.com
+
+
+# ===== 业务范围 =====
+import/export of various goods; international trade; business information consulting; enterprise management advisory; project investment planning; goods wholesale and retail; supply chain management.
+→ 替换为：Industrial investment and supply chain operation; international trade and distribution of various goods; product research and development, brand operation; business consultation and project planning
+
+
+# ===== 视觉风格与设计系统（不预设具体 CSS） =====
+【当前脚本默认风格】：参考 Lynk & Co 官网气质（大胆、现代、动效丰富、专业带趣味）
+→ 修改为：比亚迪汽车官网
+

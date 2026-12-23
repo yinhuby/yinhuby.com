@@ -1,0 +1,10 @@
+# Verification screenshots — build artifacts.
+# Regenerate with: node _tools/browser-check.mjs  /  node _tools/mobile-check.mjs
+_tools/shots/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
