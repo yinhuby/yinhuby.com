@@ -1,6 +1,9 @@
-# Verification screenshots — build artifacts.
+# Verification screenshots - build artifacts.
 # Regenerate with: node _tools/browser-check.mjs  /  node _tools/mobile-check.mjs
 _tools/shots/
+
+# Debug DOM dumps from ad-hoc headless probes
+_tools/dom-*.html
 
 # OS / editor noise
 .DS_Store
